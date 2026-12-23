@@ -64,17 +64,17 @@ a:focus {
 }
 
 /* Underline that slides in on hover */
-main a:not(.thumb) {
+main a {
   background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
 }
 
-main a:not(.thumb):hover,
-main a:not(.thumb):focus {
+main a:hover,
+main a:focus {
   background-size: 100% 1px;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  main a:not(.thumb) {
+  main a {
     transition: background-size 0.25s ease-out, color 0.25s;
   }
 
