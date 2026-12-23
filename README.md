@@ -10,6 +10,7 @@ Source of https://soh-i.github.io/. Plain HTML and one stylesheet. There is no b
 | `contact.html` | Only forwards old links to Home |
 | `public/css/style.css` | All styles. Colors are at the top, under `:root` |
 | `public/img/thumbs/` | Small figures shown on Publications |
+| `sitemap.xml`, `robots.txt` | For search engines |
 | `public/img/originals/` | Full-size originals of those figures. No page uses them directly |
 
 ## Updating the site with an agent
@@ -40,7 +41,7 @@ Open this folder in Claude Code or another coding agent, paste one of these, and
 2. Check the journal page for a note on equal contribution. If you cannot open it, say so and ask. Do not guess.
 3. Check that the paper is not already on the page, for example as a preprint. If it is, replace that entry.
 4. Put it in the right category, newest first. The categories are: Retrospective clone isolation, CRISPR-Cas engineering, Lineage tracing and DNA event recording, RNA biology, Genomics, Patents. Ask before you add a new one.
-5. Change the "Last updated" date at the bottom of `works.html`, in both the `datetime` value and the visible text.
+5. Change the "Last updated" date at the bottom of `works.html`, in both the `datetime` value and the visible text. Change the `works.html` date in `sitemap.xml` to match.
 
 Entry without a figure:
 
@@ -97,7 +98,8 @@ If the first figure on Publications changes, also:
 
 - Dates look like `(Oct 2023)` or `(Apr 2021–Mar 2023)`. Newest first.
 - On Home, the @ in the email is an image, to keep it away from spam bots. Do not replace it with a typed @ or a `mailto:` link.
-- If the job title or affiliation changes, also update the `description` line in the `<head>` of `index.html`.
+- If the job title or affiliation changes, also update the `<head>`: the descriptions in `index.html` and `about.html` (each appears twice) and the profile data in `index.html`.
+- If a profile link on Home changes, update `sameAs` in that profile data too.
 - Links to other sites open in a new tab: `target="_blank" rel="noopener"`. Menu links do not.
 
 ### Preview, check, publish
