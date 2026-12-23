@@ -21,9 +21,10 @@
 
 :root {
   color-scheme: light;
+  --background: #fafaf8;
   --text: #333;
   --line: #eee;
-  --link: #d6336c;
+  --link: #cf2f67;
   --link-hover: #a61e4d;
 }
 
@@ -42,7 +43,7 @@ body {
   max-width: 760px;
   margin: 0 auto;
   padding: 0 20px;
-  background: #fff;
+  background: var(--background);
   color: var(--text);
   /* "Helvetica" is left out on purpose: Windows replaces it with Arial, and Inter would not load. */
   font-family: "Helvetica Neue", Inter, Arial, "Hiragino Sans", "Noto Sans JP", "Noto Sans CJK JP",
@@ -138,7 +139,7 @@ sup {
   /* Slightly wider than the text, so nothing shows at the sides while scrolling */
   margin: 0 -4px 16px;
   padding: 14px 4px 8px;
-  background: #fff;
+  background: var(--background);
 }
 
 .site-header a {
@@ -295,6 +296,7 @@ address {
 }
 
 .thumb img {
+  mix-blend-mode: multiply; /* white in the figures takes the page color */
   display: block;
   width: 100%;
   max-height: 150px;
