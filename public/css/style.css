@@ -217,12 +217,12 @@ ul {
 
 address {
   margin-bottom: 10px;
+  font-family: Monaco, Menlo, Consolas, "Roboto Mono", "Courier New", monospace;
+  font-size: 12px;
   font-style: normal;
 }
 
 .email {
-  font-family: Monaco, Menlo, Consolas, "Roboto Mono", "Courier New", monospace;
-  font-size: 12px;
   white-space: nowrap;
 }
 
